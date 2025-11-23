@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MawCare – Cat Care &amp; Wellness</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" as="image" href="assets/images/PHOTO-2025-11-23-12-38-02.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar"></div>
+  </div>
+  <div class="bubble-layer" aria-hidden="true"></div>
+
+  <div class="balloon-celebration" aria-hidden="true">
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-icon">
+          MC
+        </span>
+        <span class="logo-text">Maw<span>Care</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#adoption">Adoption</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#plans">Plans</a></li>
+        </ul>
+      </nav>
+
+      <button class="btn btn-outline header-cta" type="button">
+        Get in touch
+      </button>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section reveal-on-scroll" data-animate="fade-up" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <article class="hero-card">
+          <div class="hero-copy">
+            <p class="eyebrow">Gently, expert care for your feline friend</p>
+            <h1 id="hero-heading">
+              Maw <span>Care</span>
+            </h1>
+            <p class="hero-subtitle">
+              From wellness to grooming, we keep your cat calm, healthy, and happy.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#plans" class="btn btn-primary">Get started</a>
+              <div class="hero-rating">
+                <div class="stars" aria-hidden="true">
+                  &#9733;&#9733;&#9733;&#9733;&#9733;
+                </div>
+                <p>
+                  <strong>5-Star ratings</strong><br />
+                  Across trusted platforms
+                </p>
+              </div>
+            </div>
+
+            <p class="hero-footnote">
+              Trusted by over <strong>13k+</strong> cat parents worldwide.
+            </p>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-image-card">
+              <div class="hero-image-backdrop"></div>
+              <img
+                src="assets/images/PHOTO-2025-11-23-12-38-02.jpg"
+                alt="Fluffy cat sitting calmly"
+                class="hero-cat-photo"
+              />
+              <div class="hero-badge">
+                <span>Your pet</span>
+                <strong>Our priority</strong>
+              </div>
+            </div>
+
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <div class="hero-meta-avatar-stack">
+                  <span class="avatar-circle"></span>
+                  <span class="avatar-circle"></span>
+                  <span class="avatar-circle"></span>
+                </div>
+                <p>Join our warm community of cat lovers.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <aside class="hero-side-column" aria-label="Highlighted services">
+          <article class="side-card reveal-on-scroll" data-animate="fade-left">
+            <header class="side-card-header">
+              <h2>Wellness consultations</h2>
+              <p>Video vet checks & stress-free follow ups.</p>
+            </header>
+            <div class="side-card-media">
+              <video
+                class="service-video auto-video"
+                src="assets/videos/VIDEO-2025-11-23-12-34-43.mp4"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-label="Cat wellness consultation"
+              ></video>
+            </div>
+          </article>
+
+          <article class="side-card reveal-on-scroll" data-animate="fade-left">
+            <header class="side-card-header">
+              <h2>Healthy cat food</h2>
+              <p>Curated, vet-approved nutrition plans.</p>
+            </header>
+            <div class="side-card-media">
+              <video
+                class="service-video auto-video"
+                src="assets/videos/VIDEO-2025-11-23-12-35-12.mp4"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-label="Healthy cat food options"
+              ></video>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="services-section reveal-on-scroll" data-animate="fade-up" aria-labelledby="services-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-heading">Everything your cat needs in one place</h2>
+          <p>
+            Choose from personalized wellness plans, behavior support, and spa-grade grooming.
+          </p>
+        </header>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <h3>Wellness consultations</h3>
+            <p>
+              Regular check-ins, vaccination reminders, and early health screenings designed for indoor and outdoor cats.
+            </p>
+            <ul>
+              <li>Video or in-clinic visits</li>
+              <li>Personalized wellness roadmap</li>
+              <li>24/7 nurse chat support</li>
+            </ul>
+            <video
+              class="service-video auto-video"
+              src="assets/videos/VIDEO-2025-11-23-12-35-25.mp4"
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Cat at a wellness check"
+            ></video>
+          </article>
+
+          <article class="service-card">
+            <h3>Healthy food options</h3>
+            <p>
+              Tailored meal plans based on age, lifestyle, and sensitivities, delivered to your door.
+            </p>
+            <ul>
+              <li>Grain-free and hypoallergenic choices</li>
+              <li>Portion control guidance</li>
+              <li>Fresh treats & toppers</li>
+            </ul>
+            <video
+              class="service-video auto-video"
+              src="assets/videos/VIDEO-2025-11-23-12-35-39.mp4"
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Cat enjoying a meal"
+            ></video>
+          </article>
+
+          <article class="service-card">
+            <h3>Behavior training</h3>
+            <p>
+              Gentle, reward-based behavior coaching for anxious, shy, or playful cats.
+            </p>
+            <ul>
+              <li>Litter box & scratching solutions</li>
+              <li>Introducing new pets at home</li>
+              <li>Interactive enrichment plans</li>
+            </ul>
+            <video
+              class="service-video auto-video"
+              src="assets/videos/VIDEO-2025-11-23-12-35-55.mp4"
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Cat playing during training"
+            ></video>
+          </article>
+
+          <article class="service-card">
+            <h3>Grooming & spa</h3>
+            <p>
+              Calm, low-stress grooming that keeps coats glossy and paws perfectly pampered.
+            </p>
+            <ul>
+              <li>De-shedding & coat care</li>
+              <li>Nail trims and paw care</li>
+              <li>Spa baths & blow-dry</li>
+            </ul>
+            <video
+              class="service-video auto-video"
+              src="assets/videos/VIDEO-2025-11-23-12-36-12.mp4"
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Cat being groomed gently"
+            ></video>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="adoption" class="adoption-section reveal-on-scroll" data-animate="fade-up" aria-labelledby="adoption-heading">
+      <div class="container adoption-grid">
+        <div class="adoption-copy">
+          <header class="section-header">
+            <p class="eyebrow">Adoption</p>
+            <h2 id="adoption-heading">Find your purrfect match</h2>
+            <p>
+              Meet gentle rescues, bonded pairs, and playful kittens waiting for a forever lap.
+            </p>
+          </header>
+
+          <ul class="adoption-highlights">
+            <li><strong>1-on-1 meetups</strong> in our calm cat lounges.</li>
+            <li><strong>Behavior notes</strong> for every cat, written by our team.</li>
+            <li><strong>Starter kit</strong> with food, toys, and a comfort blanket.</li>
+          </ul>
+
+          <a href="#plans" class="btn btn-primary">View adoption plans</a>
+        </div>
+
+        <div class="gallery">
+          <div class="gallery-carousel" aria-label="Adoptable cats photo carousel">
+            <div class="gallery-track">
+              <figure class="gallery-slide is-active">
+                <img src="assets/images/PHOTO-2025-11-23-12-37-09.jpg" alt="Cat looking at the camera" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-37-28.jpg" alt="Playful cat reaching out" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-37-45.jpg" alt="Cat relaxing on a blanket" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-38-19.jpg" alt="Sleepy cat curled up" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-38-30.jpg" alt="Curious cat staring outside" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-38-54.jpg" alt="Cat posing in the sun" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-39-08.jpg" alt="Cat sitting on a chair" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-39-23.jpg" alt="Cat with bright green eyes" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-39-38.jpg" alt="Two cats cuddling together" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-39-54.jpg" alt="Cat laying on a sofa" />
+              </figure>
+              <figure class="gallery-slide">
+                <img src="assets/images/PHOTO-2025-11-23-12-40-14.jpg" alt="Cat looking curious at camera" />
+              </figure>
+            </div>
+
+            <button class="carousel-control prev" type="button" aria-label="Previous cat">
+              &#8249;
+            </button>
+            <button class="carousel-control next" type="button" aria-label="Next cat">
+              &#8250;
+            </button>
+
+            <div class="carousel-dots" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section reveal-on-scroll" data-animate="fade-up" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <header class="section-header">
+            <p class="eyebrow">About MawCare</p>
+            <h2 id="about-heading">Expert cat-only care, designed for calm</h2>
+          </header>
+          <p>
+            We're a cat-first studio that blends veterinary science, behavior expertise, and spa-level grooming.
+            Every visit is designed around slow introductions, cozy hiding spots, and gentle handling.
+          </p>
+          <p>
+            Our team of cat behaviorists, groomers, and vets collaborate so your cat gets consistent, compassionate care
+            from their first wellness check to their golden years.
+          </p>
+          <div class="about-stats">
+            <div>
+              <strong data-count="13" data-suffix="k+">0</strong>
+              <span>Happy cats cared for</span>
+            </div>
+            <div>
+              <strong data-count="4">0</strong>
+              <span>Locations across the city</span>
+            </div>
+            <div>
+              <strong data-count="24" data-suffix="/7">0</strong>
+              <span>Care & chat support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-video">
+          <video
+            class="hero-about-video auto-video"
+            src="assets/videos/VIDEO-2025-11-23-12-36-27.mp4"
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-label="Happy cats at MawCare"
+          ></video>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos" class="videos-section reveal-on-scroll" data-animate="fade-up" aria-labelledby="videos-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Videos</p>
+          <h2 id="videos-heading">See our cats in action</h2>
+          <p>Real moments with our feline guests and their humans.</p>
+        </header>
+
+        <video
+          class="videos-main-video"
+          src="assets/videos-with-sound/VIDEO-2025-11-23-15-03-51.mp4"
+          controls
+          playsinline
+          preload="metadata"
+        ></video>
+
+        <video
+          class="videos-main-video"
+          src="assets/videos-with-sound/VIDEO-2025-11-23-15-02-33.mp4"
+          controls
+          playsinline
+          preload="metadata"
+        ></video>
+      </div>
+    </section>
+
+    <section id="plans" class="plans-section reveal-on-scroll" data-animate="fade-up" aria-labelledby="plans-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Plans</p>
+          <h2 id="plans-heading">Choose a plan that fits your cat</h2>
+          <p>Flexible monthly memberships that bundle wellness, grooming, and behavior support.</p>
+        </header>
+
+        <div class="plans-grid">
+          <article class="plan-card">
+            <h3>Starter Paws</h3>
+            <p class="plan-price">$29 <span>/ month</span></p>
+            <ul>
+              <li>Annual wellness exam</li>
+              <li>Vaccination reminders</li>
+              <li>Basic nutrition check</li>
+            </ul>
+            <button class="btn btn-secondary" type="button">Get this plan</button>
+          </article>
+
+          <article class="plan-card plan-featured">
+            <div class="plan-tag">Most popular</div>
+            <h3>Happy Whiskers</h3>
+            <p class="plan-price">$59 <span>/ month</span></p>
+            <ul>
+              <li>2 wellness visits / year</li>
+              <li>Quarterly grooming sessions</li>
+              <li>Behavior coaching hotline</li>
+            </ul>
+            <button class="btn btn-primary" type="button">Get this plan</button>
+          </article>
+
+          <article class="plan-card">
+            <h3>Royal Maine Coon</h3>
+            <p class="plan-price">$99 <span>/ month</span></p>
+            <ul>
+              <li>Unlimited vet chat</li>
+              <li>Monthly spa & grooming</li>
+              <li>Priority weekend bookings</li>
+            </ul>
+            <button class="btn btn-secondary" type="button">Get this plan</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> MawCare. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
